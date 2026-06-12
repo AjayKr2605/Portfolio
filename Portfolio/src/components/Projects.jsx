@@ -16,20 +16,19 @@ const Projects = () => {
     },
     {
       title: "Learning Management System",
-      desc: "A web-based learning management system that enables users to access courses, track progress, and manage educational content efficiently.",
+      desc: "A web-based learning management system that enables users  to access courses, track progress, and manage educational content efficiently.",
     },
   ];
 
   return (
-    <div id="projects" className="py-20 px-6 max-w-6xl mx-auto">
-      <h2 className="text-3xl font-bold text-center mb-10">Projects</h2>
-
+    <div id="projects" className="py-20 px-6 max-w-6xl mx-auto"> 
+      <h2 className="text-3xl font-bold text-center mb-10">Projects </h2>
       <div className="grid md:grid-cols-2 gap-8">
-        {projects.map((project, index) => (
+        {projects.map((project, index) =>(
           <a
             key={index}
             href={project.link}
-            className="block bg-gray-900 p-6 rounded-xl shadow-lg hover:scale-105 transition"
+            className="block bg-gray-900  p-6 rounded-xl shadow-lg hover:scale-105 t ransition"
           >
             <h3 className="text-xl font-bold mb-2 text-blue-500">
               {project.title}
